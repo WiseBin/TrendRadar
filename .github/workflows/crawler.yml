@@ -5,8 +5,6 @@ on:
     # 每小时第 33 分钟运行（北京时间，GitHub Actions 可能延迟）
     - cron: "33 * * * *"
 
-  push:
-
   workflow_dispatch:
 
 concurrency:
