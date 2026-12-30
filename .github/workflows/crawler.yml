@@ -5,15 +5,10 @@ on:
     # 每小时第 33 分钟运行（北京时间，GitHub Actions 可能延迟）
     - cron: "33 * * * *"
 
-  push:
-    branches: [master]
-    paths:
-      - '.github/workflows/crawler.yml'
-
   workflow_dispatch:
 
 concurrency:
-  group: crawler-${{ github.ref_name }}-${{ github.run_id }}
+  group: crawler-${{ github.ref_name }}
   cancel-in-progress: true
 
 permissions:
